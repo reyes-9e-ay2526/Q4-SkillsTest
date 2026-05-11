@@ -1,0 +1,18 @@
+body { font-family: 'Segoe UI', sans-serif; }
+
+#sidebar {
+    width: 180px;
+    min-height: 100vh;
+    background: #1a1d2e;
+}
+
+#sidebar a {
+    color: #9ca3af;
+    text-decoration: none;
+    padding: 0.4rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    margin-bottom: 0.2rem;
+}
+
+#sidebar a:hover { background: rgba(255,255,255,0.08); color: #fff; }
